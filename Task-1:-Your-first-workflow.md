@@ -40,3 +40,18 @@ If you expand "Set up job", and then "GITHUB_TOKEN Permissions" you will see tha
 Go to the settings tab of the repository and go to the "Actions" -> "General" section.
 Now scroll to the bottom and lock down the default permissions for workflows, this greatly reduces the impact of a vulnerable workflow.
 <img width="803" height="345" alt="msedge_E936tAjBub" src="https://github.com/user-attachments/assets/24dc0046-c6d1-40f6-8c16-25f06b22d131" />
+
+
+# Step 4: Editing your workflow
+Now that we know it works, and we've fixed that issue with permissions lets make each workflow run include the user who triggered it and remove all the trigger conditions other than workflow_dispatch.
+To do the first we are going to add the run-name: key after naming the workflow and then use the ${{ github.actor }} context.
+
+The second should be much easier as the workflow_dispatch is already included in the code, the answers branch also demonstrates other triggers that you may want to experiment with, which can be found [here.](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows)
+I will note now that these three examples are functionally identical.
+```
+on: workflow_dispatch 
+on: [workflow_dispatch]
+on: 
+  workflow_dispatch:
+```
+On the actions tab you can select the "CI" workflow where you will see an option to run the workflow, from here out this is how all workflows in the workshop will be triggered
