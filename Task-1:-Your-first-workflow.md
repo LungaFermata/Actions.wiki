@@ -47,11 +47,14 @@ Now that we know it works, and we've fixed that issue with permissions lets make
 To do the first we are going to add the run-name: key after naming the workflow and then use the ${{ github.actor }} context.
 
 The second should be much easier as the workflow_dispatch is already included in the code, the answers branch also demonstrates other triggers that you may want to experiment with, which can be found [here.](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows)
-
 I will note now that these three examples are functionally identical.
 ```
-on: workflow_dispatch 
+on: workflow_dispatch
+```
+```
 on: [workflow_dispatch]
+```
+```
 on: 
   workflow_dispatch:
 ```
