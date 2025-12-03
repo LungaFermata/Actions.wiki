@@ -9,6 +9,7 @@ You can change the fields on the next page if you wish or simply click the "Crea
 
 Once you have done so you will be automatically navigated to your own fork of this repository.
 
+
 # Step 2: Create a new workflow
 Navigate to the "Actions" tab of your repo and enable the workflows in the repository.
 Then click the "New workflow" button top left.
@@ -26,6 +27,7 @@ While this isn't normally best practice it will save a lot of time for no real l
 Once you commit the workflow will trigger due to you pushing a commit to the branch "main".
 When a workflow is triggered by push it will report its status on the associated commit both on the code tab and when viewing commits
 <img width="476" height="90" alt="msedge_X5puGfDfuk" src="https://github.com/user-attachments/assets/d01ee0ab-7a36-445c-b22b-3743c32e580e" />
+
 
 # Step 3: Inspect the workflow run
 Navigate back to the actions tab and select the workflow run to see the full summary.
