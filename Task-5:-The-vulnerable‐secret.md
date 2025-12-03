@@ -1,0 +1,1 @@
+Task 5 is best performed on my repository, and likely best done as a group, so just let me know if you get up to here (or skipped to here because you were more interested in this) and I will talk about getting it started. After the workshop is finished I will eventually write up ways you can set it up on your own repository.
