@@ -58,4 +58,6 @@ on: [workflow_dispatch]
 on: 
   workflow_dispatch:
 ```
-On the actions tab you can select the "CI" workflow where you will see an option to run the workflow, from here out this is how all workflows in the workshop will be triggered
+On the actions tab you can select the "CI" workflow where you will see an option to run the workflow, from here out this is how all workflows in the workshop will be triggered as it is significantly easier for testing.
+Once you are finished your workflow run should look similar to this.
+<img width="902" height="219" alt="msedge_yxsQi30wMf" src="https://github.com/user-attachments/assets/d43c6dcd-0c89-4b80-aabf-91b3b8994166" />
