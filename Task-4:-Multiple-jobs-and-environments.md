@@ -6,6 +6,13 @@ One of the most common uses is to test a program on multiple operating systems o
 
 For our `C-compile.yml` we are going to keep it simple and also compile it with clang.
 clan is a drop in replacement for gcc to the extent that all you need to do is create the matrix with gcc and clang in it and replace all other instances of gcc with the context for the matrix.
+To do this you can create a matrix under the build job.
+```
+strategy:
+  matrix:
+    compiler: [gcc, clang] 
+```
+and then replace other instances of gcc in the workflow with `${{ matrix.compiler }}`.
 The one caveat to this is that they will both try to upload an artifact of the same name, to fix this you can add the context variable to the name of the artifact differentiating the two.
 When done correctly your job summary should look something like this.
 
