@@ -64,3 +64,6 @@ Here is an example of how you can write this step, you can consult https://githu
     body: version 1.0.${{ github.run_id }} of hello_world.exe
     files: hello_world.exe
 ```
+
+Once it it set up, your job should pause when it reaches the step that deploys to the production environment, requiring your approval before it can run.
+<img width="2438" height="804" alt="Screenshot 2025-12-04 114950" src="https://github.com/user-attachments/assets/be60ad2c-7893-4fd1-8e7f-58f10ebec189" />
